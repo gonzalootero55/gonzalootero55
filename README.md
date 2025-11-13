@@ -1,6 +1,6 @@
-# 👋 ¡Hola! Soy Gonzalo Otero  
+# ¡Hola! Soy Gonzalo Otero  
 
-🎯 **Data Science student | Python | SQL | Power BI**  
+**Data Science student | Python | SQL | Power BI**  
 Busco oportunidades para desarrollarme como **Data Analyst Jr.**
 
 ---
