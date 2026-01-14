@@ -1,51 +1,52 @@
-# ¡Hola! Soy Gonzalo Otero  
+👋 ¡Hola! Soy Gonzalo Otero
 
-**Data Science student | Python | SQL | Power BI**  
-Busco oportunidades para desarrollarme como **Data Analyst Jr.**
+💻 Front End Developer | Web Developer
+📊 Data Science Student | Python | SQL | Power BI
 
----
+Busco oportunidades para desarrollarme como Desarrollador Web / Front End, sin dejar de lado mi formación en Data & Analytics.
 
-## Sobre mí  
-- 💻 Estudiante de Data Science y Full Stack Web Developer  
-- 🔍 En constante aprendizaje de Python (Pandas, Numpy, Seaborn) y SQL  
-- 🤝 Disfruto trabajar en equipo y aprender de otros profesionales  
+🚀 Sobre mí
 
----
+🎓 Estudiante de Data Science y Diplomatura Web Developer (UTN.BA)
 
-## 🧱 Proyectos 
+🌐 Formación en Front End Development (HTML, CSS, JavaScript, React)
 
-- [🔹 GoTech-Pagina](https://github.com/gonzalootero55/GoTech-Pagina) — Proyecto web inicial
-- [📊 Data Analysis Portfolio](https://github.com/gonzalootero55/data-portfolio) *(en construcción)*
+📈 Conocimientos en Python (Pandas, NumPy, Seaborn) y SQL
 
----
+🛠️ En constante aprendizaje y desarrollo de proyectos web y de datos
 
-## ⚙️ Tecnologías y herramientas  
-**Lenguajes:** Python, SQL, JavaScript  
-**Herramientas:** Power BI, Excel, Git, Jupyter Notebooks  
-**Bases de datos:** MySQL, PostgreSQL  
+🤝 Disfruto trabajar en equipo y aprender de otros profesionales
 
----
+🧩 Proyectos
+🌐 Desarrollo Web
 
-## 📫 Contacto  
-📍 Argentina  
-[gonzalo.otero55@gmail.com](mailto:gonzalo.otero55@gmail.com)  
-[LinkedIn](https://linkedin.com/in/gonzalootero-)  
-[GitHub](https://github.com/gonzalootero55)
+🔹 GoTech – Página Web
+Proyecto web inicial realizado como parte de la Diplomatura Web Developer.
 
----
+🔹 E-commerce con TiendaNube (en desarrollo)
+Tienda online integrada con TiendaNube, enfocada en estructura, lógica y buenas prácticas front end.
 
+📊 Data & Analytics
 
-<!--
-**gonzalootero55/gonzalootero55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📈 Data Analysis Portfolio (en construcción)
+Análisis de datos con Python, SQL y visualizaciones en Power BI.
 
-Here are some ideas to get you started:
+🛠️ Tecnologías y herramientas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Front End / Web
+
+HTML | CSS | JavaScript | React
+
+Git | GitHub
+
+Data & Analytics
+
+Python | SQL
+
+Pandas | NumPy | Power BI
+
+Jupyter Notebooks
+
+Bases de datos
+
+MySQL | PostgreSQL
